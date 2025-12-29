@@ -1,184 +1,127 @@
-/* ================================
-   CSS TUTORIAL - Your Portfolio Styles
-   ================================ */
-
-/* --- RESET & BASE STYLES --- */
-/* The * selector targets ALL elements */
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;  /* Makes sizing more intuitive */
+    box-sizing: border-box;
 }
 
-/* Body - the main container */
+header {
+    background-color: #333;
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+header p {
+    max-width: 800px;
+    margin: auto;
+}
+
+
 body {
+    background-color: #f4f4f4;
     font-family: 'Segoe UI', Arial, sans-serif;
-    line-height: 1.6;        /* Space between lines of text */
-    color: #333;             /* Dark gray text */
-    background-color: #f8f9fa;
+    line-height: 1.6;
 }
 
-/* --- NAVIGATION --- */
 nav {
-    background-color: #2c3e50;  /* Dark blue-gray */
-    padding: 15px 20px;
-    position: sticky;           /* Stays at top when scrolling */
-    top: 0;
+    background-color: #222;
+    padding: 15px;
+    text-align: center;
 }
 
 nav a {
     color: white;
-    text-decoration: none;      /* Removes underline */
-    margin-right: 20px;
-    font-weight: 500;
+    margin: 0 15px;
+    text-decoration: none;
 }
 
-nav a:hover {                   /* When mouse hovers over link */
-    color: #3498db;             /* Light blue */
+nav a:hover {
+    color: #3498db;
 }
 
-/* --- HEADER SECTION --- */
-header {
-    background: linear-gradient(135deg, #667eea, #764ba2);  /* Gradient */
-    color: white;
-    text-align: center;
-    padding: 80px 20px;
+h2{
+    color: #555;
 }
 
-header h1 {
-    font-size: 2.5rem;          /* rem = relative to root font size */
-    margin-bottom: 10px;
+
+
+p {
+    font-size: 18px;
 }
 
-header p {
-    font-size: 1.2rem;
-    opacity: 0.9;               /* Slightly transparent */
-}
 
-/* --- SECTIONS (Skills, Projects, Contact) --- */
-section {
-    padding: 60px 20px;
-    max-width: 800px;           /* Limits width for readability */
-    margin: 0 auto;             /* Centers the section */
-}
 
-section h2 {
-    font-size: 2rem;
-    margin-bottom: 30px;
-    color: #2c3e50;
-    border-bottom: 3px solid #3498db;
-    padding-bottom: 10px;
-    display: inline-block;
-}
 
-/* --- SKILLS LIST --- */
-#skills ul {
-    list-style: none;           /* Removes bullet points */
-    display: flex;              /* Puts items in a row */
-    flex-wrap: wrap;            /* Wraps to next line if needed */
-    gap: 10px;                  /* Space between items */
-}
-
-#skills li {
-    background: #3498db;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 25px;        /* Rounded corners */
-}
-
-/* --- PROJECT CARDS --- */
-.project {
-    background: white;
-    padding: 25px;
-    margin-bottom: 20px;
-    border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);  /* Subtle shadow */
-    transition: transform 0.3s;              /* Smooth animation */
-}
-
-.project:hover {
-    transform: translateY(-5px);  /* Lifts up on hover */
-}
-
-.project h3 {
-    color: #2c3e50;
-    margin-bottom: 10px;
-}
-
-.project p {
-    color: #666;
-}
-
-/* --- CONTACT FORM --- */
-#contact {
-    background: white;
-    border-radius: 10px;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-}
-
-form {
+ul {
+    list-style: none; 
     display: flex;
-    flex-direction: column;     /* Stack inputs vertically */
-    gap: 15px;                  /* Space between inputs */
-    margin-top: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
-input, textarea {
-    padding: 12px;
-    border: 2px solid #ddd;
-    border-radius: 5px;
-    font-size: 1rem;
-    font-family: inherit;       /* Uses same font as body */
-}
 
-input:focus, textarea:focus {
-    outline: none;              /* Removes default outline */
-    border-color: #3498db;      /* Blue border when focused */
-}
-
-textarea {
-    min-height: 120px;
-    resize: vertical;           /* Only resize vertically */
-}
-
-button {
-    background: #3498db;
+li { 
+    background-color: #3498db;
     color: white;
-    padding: 12px 30px;
-    border: none;
-    border-radius: 5px;
-    font-size: 1rem;
-    cursor: pointer;            /* Hand cursor on hover */
-    transition: background 0.3s;
+    padding: 8px 16px;
+    border-radius: 4px;
+  
 }
 
-button:hover {
-    background: #2980b9;        /* Darker blue on hover */
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration:underline;
 }
 
-/* --- FOOTER --- */
+section {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.project {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+
 footer {
-    background: #2c3e50;
+    background-color: #333;
     color: white;
     text-align: center;
     padding: 20px;
-    margin-top: 40px;
 }
 
-/* --- RESPONSIVE DESIGN --- */
-/* Adjusts layout for screens smaller than 600px */
+/* =========== RESPONSIVE DESIGN=========== */
+
 @media (max-width: 600px) {
-    header h1 {
-        font-size: 1.8rem;
+    header {
+        padding: 20px;
     }
 
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    header p {
+        font-size: 14px;
+    }
     nav {
         display: flex;
         flex-wrap: wrap;
+        justify-content: center;
         gap: 10px;
     }
 
     nav a {
-        margin-right: 10px;
+        margin: 0;
+    }
+
+    section {
+        padding: 20px 15px;
     }
 }
